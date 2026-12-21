@@ -23,6 +23,15 @@ Déjalos que te lo cuenten ellos, que también tienen mucho que decir. [Por aqu�
 ¿Nos vamos? Bueno, si no tienes más remedio, vete tú delante. Que yo todavía no he acabado de contar una cosa…
 
 {% assign obras = site.articulos | where: 'status','published' | where: 'published', true | where: 'narrator','Gabi' | sort: 'date_published' | reverse %}
+{% assign series_gabi = site.pages | where: 'layout','serie' | where: 'status','published' | where: 'narrator','Gabi' %}
+{% for serie in series_gabi %}
+{% assign entregas = obras | where: 'series',serie.series_id %}
+{% if entregas.size > 0 %}
+## [{{ serie.title }}]({{ serie.url | relative_url }})
+{{ serie.description }}
+{% endif %}
+{% endfor %}
+
 {% if obras.size > 0 %}
 ## Historias de Gabi
 {% include listado.html obras=obras %}
