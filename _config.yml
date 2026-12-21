@@ -1,0 +1,27 @@
+title: El Solano
+description: Memoria, conocimiento, literatura y pensamiento de la Sierra de Francia.
+url: https://solano.lasierradefrancia.es
+baseurl: ""
+lang: es
+timezone: Europe/Madrid
+markdown: kramdown
+launch_ready: false
+collections:
+  articulos:
+    output: true
+    permalink: /articulos/:name/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - editorial
+  - scripts
+  - vendor
+defaults:
+  - scope:
+      path: ""
+      type: articulos
+    values:
+      layout: articulo
+      published: false
+      status: draft

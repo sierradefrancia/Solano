@@ -1,0 +1,25 @@
+generos:
+  relato: Relato
+  novela-por-entregas: Novela por entregas
+  cronica: Crónica
+  reportaje: Reportaje
+  divulgacion-cientifica: Divulgación científica
+  tecnico: Artículo técnico
+  investigacion: Investigación
+  ensayo: Ensayo
+  entrevista: Entrevista
+  testimonio: Testimonio
+temas:
+  historia-y-memoria: Historia y memoria
+  naturaleza-y-ciencia: Naturaleza y ciencia
+  cultura-y-patrimonio: Cultura y patrimonio
+  paisaje-y-territorio: Paisaje y territorio
+  gastronomia-y-saberes: Gastronomía y saberes
+  sociedad-y-futuro: Sociedad y futuro
+modos:
+  documental: Documental
+  divulgacion: Divulgación
+  ensayo: Ensayo
+  ficcion: Ficción
+  testimonio: Testimonio
+  mixto: Mixto

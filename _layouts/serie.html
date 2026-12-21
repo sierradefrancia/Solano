@@ -1,0 +1,6 @@
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1><p class="standfirst">{{ page.description | escape }}</p>
+<div class="prose">{{ content }}</div>
+{% assign obras = site.articulos | where: 'status','published' | where: 'published', true | where: 'series',page.series_id | sort: 'series_order' %}{% include listado.html obras=obras %}

@@ -1,0 +1,6 @@
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1><p class="standfirst">{{ page.description | escape }}</p>
+<div class="prose">{{ content }}</div>
+<ul class="works">{% assign obras = site.articulos | where: 'status','published' | where: 'published', true %}{% for id in page.works %}{% assign obra = obras | where: 'editorial_id',id | first %}{% if obra %}<li><a href="{{ obra.url | relative_url }}">{{ obra.title | escape }}</a><p>{{ obra.description | escape }}</p></li>{% endif %}{% endfor %}</ul>

@@ -1,0 +1,33 @@
+# El Solano — base funcional
+Jekyll, GitHub Pages. Dominio: solano.lasierradefrancia.es. Encargo NX-SOLANO-003 y SEO-SOLANO-001. `launch_ready: false` mantiene noindex,follow en HTML, robots sin anuncio de sitemap, sitemap vacío y llms sin inventario. No cambiar hasta autorización de Nexus y verificación SEO. CNAME se preserva.
+
+## Publicación y metadatos
+Las obras tienen una única sede `/articulos/{slug}/`. Solo colocar obras aprobadas en `_articulos`; borradores de trabajo en `editorial/` (excluido), con `published: false`. Jekyll dispone además de valor por defecto published:false para la colección. Para obra aprobada se exige published:true, status:published. Comprobar salida real antes de desplegar; no usar --unpublished. No migrar ni reproducir patrimonio del Atlas sin autorización.
+
+```yaml
+layout: articulo
+title: <título>
+description: <resumen>
+slug: <slug>
+editorial_id: <ID persistente>
+status: draft
+published: false
+genre: <clave de _data/taxonomias.yml>
+themes: []
+atlas_entities: []
+atlas_sources: [] # lista de objetos url, title y function
+series: null
+series_order: null
+collections: []
+author: <autoría acreditada>
+author_type: null # Person u Organization solo si corresponde
+narrator: null # Gabi si realmente narra
+epistemic_mode: <clave de taxonomías>
+date_published: null
+last_modified_at: null
+illustration: null # src, alt, credit, license, method, source, width, height
+```
+Las piezas de género ficticio necesitan nota de ficción y fuentes de contexto; no inventar autorías. Series: página con layout serie, permalink /series/{slug}/, series_id, status published solo con al menos una obra publicada, descripción y sinopsis. Colecciones: layout coleccion, works (IDs en orden), permalink /colecciones/{slug}/, contenido real y selección explicada. No generar índices vacíos ni duplicar textos. Fichas y rutas canónicas independientes de clasificación. No publicar material familiar. No fotografías; ilustración artística con trazabilidad.
+
+## Verificación
+`bundle install`; `bundle exec jekyll build`; comprobar sitemap y llms, estado de borradores y HTML de cada página. En fase de montaje: cinco páginas de presentación, cero artículos publicados; `robots.txt` permite rastreo del noindex. Identidad gráfica y primera selección de obras pendientes de revisión. No usar fechas de compilación como modificaciones sustanciales.

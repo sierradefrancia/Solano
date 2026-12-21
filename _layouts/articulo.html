@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% if page.status == 'published' and page.published == true %}
+<article class="longform">
+<header class="article-header">
+{% if page.genre %}<p class="kicker">{{ site.data.taxonomias.generos[page.genre] | default: page.genre | escape }}</p>{% endif %}
+<h1>{{ page.title | escape }}</h1><p class="standfirst">{{ page.description | escape }}</p>
+<div class="byline">{% if page.author %}<span>Por {{ page.author | escape }}</span>{% endif %}{% if page.narrator %}<span>Voz narrativa: {{ page.narrator | escape }}</span>{% endif %}{% if page.date_published %}<time datetime="{{ page.date_published | date: '%Y-%m-%d' }}">{{ page.date_published | date: '%d/%m/%Y' }}</time>{% endif %}</div>
+{% if page.epistemic_mode %}<p class="epistemic">{{ site.data.taxonomias.modos[page.epistemic_mode] | default: page.epistemic_mode | escape }}{% if page.epistemic_mode == 'ficcion' %} · Obra literaria, no testimonio histórico.{% endif %}</p>{% endif %}
+</header>
+{% if page.illustration.src %}<figure><img src="{{ page.illustration.src | relative_url }}" alt="{{ page.illustration.alt | escape }}" {% if page.illustration.width and page.illustration.height %}width="{{ page.illustration.width }}" height="{{ page.illustration.height }}"{% endif %} decoding="async"><figcaption>{{ page.illustration.credit | escape }} · {{ page.illustration.license | escape }}{% if page.illustration.method %} · {{ page.illustration.method | escape }}{% endif %}{% if page.illustration.source %} · <a href="{{ page.illustration.source | escape }}">Procedencia</a>{% endif %}</figcaption></figure>{% endif %}
+<div class="prose">{{ content }}</div>
+{% if page.atlas_sources.size > 0 %}<section class="article-notes"><h2>Fuentes y contexto documental</h2><ul>{% for src in page.atlas_sources %}<li><a href="{{ src.url | escape }}">{{ src.title | escape }}</a>{% if src.function %} — {{ src.function | escape }}{% endif %}</li>{% endfor %}</ul></section>{% endif %}
+{% if page.series %}{% assign publicados = site.articulos | where: 'status', 'published' | where: 'published', true %}{% assign capitulos = publicados | where: 'series', page.series | sort: 'series_order' %}<nav class="article-notes" aria-label="Capítulos de la serie"><h2>En esta serie</h2><ol>{% for cap in capitulos %}<li>{% if cap.url == page.url %}<span aria-current="page">{{ cap.title | escape }}</span>{% else %}<a href="{{ cap.url | relative_url }}">{{ cap.title | escape }}</a>{% endif %}</li>{% endfor %}</ol><div class="chapter-nav">{% for cap in capitulos %}{% if cap.url == page.url %}{% unless forloop.first %}{% assign prev_index = forloop.index0 | minus: 1 %}{% assign anterior = capitulos[prev_index] %}<a rel="prev" href="{{ anterior.url | relative_url }}">← {{ anterior.title | escape }}</a>{% endunless %}{% unless forloop.last %}{% assign next_index = forloop.index %}{% assign siguiente = capitulos[next_index] %}<a rel="next" href="{{ siguiente.url | relative_url }}">{{ siguiente.title | escape }} →</a>{% endunless %}{% endif %}{% endfor %}</div></nav>{% endif %}
+{% if page.themes.size > 0 %}<p class="article-notes">Temas: {% for item in page.themes %}{{ site.data.taxonomias.temas[item] | default: item | escape }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
+{% if page.last_modified_at %}<p class="work-meta">Revisión sustancial: <time datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: '%d/%m/%Y' }}</time>.</p>{% endif %}
+<p class="backlink"><a href="{{ '/articulos/' | relative_url }}">Volver a Artículos</a></p>
+</article>
+{% endif %}

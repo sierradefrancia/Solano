@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == '/' %}El Solano · La Sierra que contamos, escuchamos y pensamos{% else %}{{ page.title | escape }} · El Solano{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% assign hide_from_index = page.noindex %}{% unless site.launch_ready %}{% assign hide_from_index = true %}{% endunless %}{% if page.layout == 'articulo' or page.layout == 'serie' or page.layout == 'coleccion' %}{% unless page.status == 'published' %}{% assign hide_from_index = true %}{% endunless %}{% endif %}{% if hide_from_index %}<meta name="robots" content="noindex,follow">{% endif %}
+  <meta property="og:type" content="{% if page.layout == 'articulo' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="El Solano">
+  {% if page.illustration.src %}<meta property="og:image" content="{{ page.illustration.src | absolute_url }}">{% endif %}
+  <meta name="theme-color" content="#F4EFE4">
+  <link rel="stylesheet" href="{{ '/assets/css/solano-v1.css' | relative_url }}">
+  <style>img{max-width:100%;height:auto}figure{max-width:100%;margin-inline:0}.masthead-inner>*,.editorial-grid>*,.reading>*{min-width:0}body{overflow-wrap:break-word}</style>
+  {% if page.url == '/' %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"El Solano","url":{{ '/' | absolute_url | jsonify }},"inLanguage":"es","description":{{ site.description | jsonify }},"publisher":{"@type":"Organization","name":"Camping Sierra de Francia SLU"}}</script>{% endif %}
+  {% if page.layout == 'articulo' and page.status == 'published' and page.published == true %}
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":{% if page.epistemic_mode == 'ficcion' %}"CreativeWork"{% else %}"Article"{% endif %},"name":{{ page.title | jsonify }},"headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"inLanguage":"es"{% if page.date_published %},"datePublished":{{ page.date_published | date: "%Y-%m-%d" | jsonify }}{% endif %}{% if page.last_modified_at %},"dateModified":{{ page.last_modified_at | date: "%Y-%m-%d" | jsonify }}{% endif %}{% if page.author %}{% if page.author_type == 'Person' or page.author_type == 'Organization' %},"author":{"@type":{{ page.author_type | jsonify }},"name":{{ page.author | jsonify }}}{% endif %}{% endif %}{% if page.illustration.src %},"image":{{ page.illustration.src | absolute_url | jsonify }}{% endif %}}</script>
+  {% endif %}
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="El Solano, inicio">El Solano<span>SIERRA DE FRANCIA</span></a>
+      <nav aria-label="Navegación principal">{% assign section = page.url | remove_first: '/' | split: '/' | first %}{% assign section_url = section | prepend: '/' | append: '/' %}{% for item in site.data.navegacion %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif item.url == section_url %} aria-current="location"{% endif %}>{{ item.title }}</a>{% endfor %}</nav>
+    </div>
+  </header>
+  {% unless site.launch_ready %}<div class="edition-note">Primera edición en preparación</div>{% endunless %}
+  <main id="contenido" tabindex="-1" class="{% if page.url == '/' %}home{% else %}reading{% endif %}">
+    {% unless page.url == '/' %}<nav class="crumb" aria-label="Ruta de navegación"><a href="{{ '/' | relative_url }}">Inicio</a>{% if page.layout == 'articulo' %} / <a href="{{ '/articulos/' | relative_url }}">Artículos</a>{% endif %} / <span aria-current="page">{{ page.title | escape }}</span></nav>{% endunless %}
+    {{ content }}
+  </main>
+  <footer class="footer"><div class="footer-inner"><div><a class="footer-name" href="{{ '/' | relative_url }}">El Solano</a><p>Un lugar para contar. Un lugar para escuchar.</p></div><div class="footer-links"><a href="{{ '/sobre/' | relative_url }}">Identidad y criterios editoriales</a><a href="https://lasierradefrancia.es/">Atlas Sierra de Francia</a><a href="https://turismo.lasierradefrancia.es/">Turismo Sierra de Francia</a></div><p class="ownership">Camping Sierra de Francia SLU · Publicación editorial independiente.</p></div></footer>
+</body>
+</html>
