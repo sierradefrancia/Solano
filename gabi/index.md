@@ -4,7 +4,7 @@ title: Gabi
 description: En El Solano, Gabi nos invita a sentarnos, conversar y recorrer la Sierra de Francia.
 permalink: /gabi/
 ---
-# Gabi
+# Gabi, el "lazarillo" serrano
 
 —¡Hombre! ¿Y tú por aquí? Anda, arrímate, que te voy a contar una cosa…
 
