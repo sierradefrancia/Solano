@@ -1,7 +1,7 @@
 ---
 layout: articulo
 title: "Las Batuecas y la memoria del tiempo"
-description: "Miles de años escritos sobre la roca: geología, arte esquemático, investigación arqueológica y conservación."
+description: "Una pared de Las Batuecas guarda la historia de la roca, de quienes la pintaron y de quienes aprendieron a leerla. Un viaje por las edades del valle."
 slug: la-memoria-del-tiempo
 editorial_id: SOL-REC-003
 status: published
@@ -13,145 +13,196 @@ atlas_entities: []
 epistemic_mode: divulgacion
 date_published: 2026-12-21
 source_revision: 2026-11-25
+last_modified_at: 2026-12-21
 atlas_sources:
   - url: https://lasierradefrancia.es/lugares/las-batuecas/articulos/la-memoria-del-tiempo/
     title: "Las Batuecas y la memoria del tiempo · Atlas Sierra de Francia"
-    function: "Edición de origen; última revisión consignada 2026-11-25. Texto recuperado, sin nueva verificación de fuentes externas."
+    function: "Edición de origen; última revisión consignada 2026-11-25. Punto de partida de la edición narrativa; cotejo de IGME, BOE, Zephyrus y colecciones del CSIC."
 ---
 
-*Miles de años escritos sobre la roca. El paisaje conserva huellas de procesos naturales y de decisiones humanas que pertenecen a tiempos muy diferentes.*
+Hay un momento particularmente hermoso en Las Batuecas: aquel en que dejas de mirar una roca y empiezas a ver en ella las huellas de alguien.
 
-## La roca antes de la pintura
+Una forma rojiza, unos trazos que podrían recordar las patas de un animal, una línea que termina donde la superficie empieza a resquebrajarse. La primera reacción puede ser intentar descifrar lo que tienes delante. Después llega una pregunta más difícil: ¿cuánto tiempo separa esa mano que pintó la pared de la mirada que hoy se posa sobre ella?
 
-Antes de que alguien trazara una figura en un abrigo de Las Batuecas, la superficie elegida tenía ya una larga historia. Los materiales que forman las paredes del valle proceden de procesos geológicos que no pueden medirse con la misma escala temporal que la presencia humana.
+No sabemos el nombre de aquella persona. No sabemos si vino al lugar una sola vez o si regresó durante años. Ni siquiera podemos decir si todas las figuras de una misma superficie fueron hechas por personas que se conocieron.
 
-Las cuarcitas armoricanas, identificadas en el inventario geológico CI077, remiten a antiguos sedimentos ricos en cuarzo, consolidados y posteriormente transformados. La deformación de los estratos y la erosión diferencial contribuyeron a producir las crestas, depresiones y paredes que caracterizan el relieve. La incisión del río pertenece a otra parte de esa historia, cuya cronología local todavía requiere investigación.
+Sabemos, sin embargo, que alguien estuvo aquí. Y la permanencia de una parte de su obra nos permite acercarnos a una historia mucho más larga que la nuestra.
 
-La pintura no se encuentra sobre una superficie neutra. La inclinación de la roca, sus fracturas y la protección que ofrece un saliente condicionan tanto la posibilidad de pintar como la supervivencia de lo pintado. El agua puede circular por discontinuidades; la superficie puede alterarse; un bloque puede desprenderse. El soporte es parte del patrimonio.
+Pero incluso eso es solamente una pequeña parte del tiempo que guarda la pared.
 
-En el [estudio geológico del valle](https://lasierradefrancia.es/lugares/las-batuecas/geografia-territorio/geologia/) distinguimos la formación de los materiales, la deformación y la evolución posterior del relieve. Aquí interesa especialmente su encuentro con la arqueología: una superficie natural adquirió un significado cultural cuando alguien decidió intervenir sobre ella.
+Antes de que alguien pudiera pintarla, antes de que existiera el valle tal como lo reconocemos, antes incluso de que hubiera seres humanos, tuvo que suceder algo extraordinario: la formación de la roca.
 
-No sabemos por qué fue elegida cada pared. La orientación, la visibilidad o el resguardo pueden formularse como variables de investigación, pero no como explicaciones demostradas de las intenciones de sus autores.
+## Los millones de años que precedieron al primer trazo
 
-## La presencia humana y sus silencios
+Las Batuecas pueden parecer, desde arriba, una sucesión de laderas que se encajan unas en otras hasta encontrarse con el río. Desde el interior, en cambio, el relieve impone una escala diferente. Las paredes y crestas rocosas dejan entrever una arquitectura que no se explica únicamente por lo que vemos crecer sobre ellas.
 
-Las pinturas esquemáticas son evidencias de actividad humana, pero no constituyen una narración completa de la vida de quienes las realizaron. No sabemos sus nombres, sus lenguas ni cómo denominaban el valle. Tampoco podemos deducir de la existencia de un panel la duración de la ocupación de su entorno.
+Una de las claves de esa arquitectura se encuentra en las cuarcitas. El Inventario Español de Lugares de Interés Geológico del IGME, en su ficha CI077, identifica el valor geológico del valle, incluida la presencia de unidades cuarcíticas y de estructuras sedimentarias antiguas. Entre ellas pueden reconocerse vestigios de actividad biológica en los sedimentos.
 
-El arte esquemático peninsular suele estudiarse en relación con las sociedades de la prehistoria reciente. Esa adscripción general no equivale a una fecha absoluta para cada representación de Las Batuecas. Una figura pudo ser realizada en un momento distinto de otra próxima. La semejanza de sus formas tampoco demuestra simultaneidad.
+Es posible acercarse a esta idea sin disponer de una formación en geología. Basta imaginar el contraste entre un sedimento recién depositado y una roca que ha resistido la acción del agua durante muchísimo tiempo. No estamos imaginando el aspecto concreto que tenía Las Batuecas entonces, sino un proceso físico: materiales que se acumulan, se consolidan y experimentan transformaciones.
 
-Esta distinción es especialmente importante en un lugar donde la historia posterior ha producido tantas narraciones sobre comunidades desconocidas. Las pinturas no acreditan la leyenda moderna de una población aislada hasta su supuesto descubrimiento. Entre las representaciones prehistóricas y las fuentes medievales existe un intervalo que no podemos llenar mediante una continuidad imaginada.
+La historia posterior de la roca incluye deformaciones, exposición de los estratos y erosión. Cuando unas capas son más resistentes que otras, el desgaste contribuye a generar diferencias en el relieve. El agua aprovecha discontinuidades y fracturas; las superficies se alteran; las pendientes evolucionan.
 
-La [investigación anterior al monasterio](https://lasierradefrancia.es/lugares/las-batuecas/articulos/antes-del-monasterio/) aborda documentos de otra época y naturaleza. Ambas dimensiones enriquecen la historia del valle, pero ninguna debe utilizarse para suplir las lagunas de la otra.
+La edad del material y la edad del valle no son la misma cosa. Una roca puede haberse formado centenares de millones de años antes de quedar expuesta en una pared como las que conocemos hoy. Tampoco sabemos en qué fecha adquirió cada abrigo su forma específica: sería preciso investigar sus procesos geomorfológicos de manera individual.
 
-La presencia humana prehistórica merece ser estudiada por sí misma. El valor de sus testimonios no depende de poder vincularlos a una tradición posterior ni de identificar a sus autores con los habitantes históricos de la comarca.
+No encontramos una sucesión completa de todas esas transformaciones escrita en un único punto. Pero podemos leer algunas de sus consecuencias. Allí donde la roca presenta una cavidad, un saliente o una fractura, existe una historia anterior a cuanto los seres humanos hicieron en ella.
 
-## Aprender a mirar una figura
+Y aquellas formas naturales tuvieron otra consecuencia. Ofrecieron superficies que podían convertirse en lugares de intervención humana.
 
-El visitante que se acerca a un panel puede reconocer algunas formas y tener dificultades para distinguir otras. La simplificación de los trazos, el estado de la superficie y la iluminación condicionan esa experiencia.
+Un abrigo donde se conserva pintura es, desde este punto de vista, un encuentro entre dos tiempos extraordinariamente desiguales. El proceso que originó su soporte y el gesto que dejó el pigmento sobre él pertenecen a capítulos diferentes de la historia del mundo.
 
-Reconocer una forma animal no equivale necesariamente a identificar una especie. Describir una figura como antropomorfa significa señalar características que recuerdan a una representación humana; no demuestra la identidad, el sexo, la actividad o la posición social de la persona representada.
+## La primera pregunta no es qué significa
 
-Los signos geométricos plantean problemas adicionales. Una denominación descriptiva puede ser útil para comparar motivos, pero no debe convertirse inadvertidamente en una traducción de su significado. Llamar tectiforme a un signo por su semejanza formal con una cubierta no demuestra que represente una vivienda.
+Estamos acostumbrados a buscar significado en cuanto vemos. Ante una pintura, más aún si procede de un pasado remoto, nos atrae la posibilidad de reconocer un animal, una persona o una escena.
 
-La interpretación arqueológica necesita conservar estas diferencias. Primero se documenta qué trazos pueden observarse, cómo se relacionan y cuál es su contexto. Después se proponen clasificaciones y comparaciones. Las explicaciones sobre rituales, símbolos o prácticas sociales requieren evidencias adicionales.
+Pero las imágenes esquemáticas de Las Batuecas no entregan inmediatamente esas respuestas. El número de trazos puede ser reducido. La forma que vemos está condicionada por el estado de conservación de la superficie y a veces resulta difícil distinguir entre dos figuras próximas.
 
-El silencio de las pinturas no significa que carecieran de significado. Significa que ese significado no está disponible de manera inmediata para nosotros. Reconocer esta distancia es una forma de respeto hacia las sociedades que las produjeron.
+Una representación que recuerda la silueta de una persona puede describirse como antropomorfa. La palabra no resuelve el significado del motivo. Sirve para identificar rasgos formales que recuerdan a una figura humana y facilita la comparación con otras representaciones.
 
-## Quince nombres y más de noventa puntos pictóricos
+Algo semejante sucede con las formas clasificadas como zoomorfas, pectiniformes o tectiformes. Las denominaciones ayudan a organizar el estudio, pero la semejanza visual de un motivo esquemático con un animal, un peine o una cubierta de vivienda no demuestra que esa fuera su intención.
 
-La resolución de incoación patrimonial de 26 de enero de 1999 enumera quince conjuntos rupestres. Entre ellos figuran las Cabras Pintadas, el Corral de Morcilla y el Covacho del Pallón. El inventario geológico CI077, creado en 2016, menciona más de noventa abrigos, cavidades y puntos con registros pictóricos.
+Para interpretar una figura arqueológicamente hay que comenzar por algo que parece menos emocionante y que en realidad tiene mucho de extraordinario: aprender a verla.
 
-La diferencia resulta llamativa, pero no permite afirmar que se hayan descubierto más de setenta y cinco yacimientos desde 1999. Las fuentes cuentan unidades distintas y no está demostrado que utilicen idéntico ámbito espacial. Un conjunto nominal puede reunir varias superficies pintadas; un abrigo puede contener más de un panel.
+¿Cuántos trazos pueden identificarse? ¿De qué tonalidad son? ¿Qué relación mantienen entre ellos? ¿Existe una superposición? ¿Hay una grieta que interrumpe una línea? ¿Dónde termina de manera visible la materia atribuida a la pintura y dónde queda una mancha de origen incierto?
 
-El problema es comparable al de contar edificios, habitaciones y objetos dentro de un mismo patrimonio arquitectónico. Cada cifra puede ser correcta en su propia escala y resultar engañosa cuando se compara directamente con otra.
+La documentación precede necesariamente a lo que podamos decir acerca de las intenciones de quien pintó.
 
-Nuestro [inventario arqueológico](https://lasierradefrancia.es/lugares/las-batuecas/arte-rupestre/inventario-arqueologico/) conserva los quince nombres de la resolución con identificadores editoriales estables. No pretende sustituir un catálogo arqueológico exhaustivo. Su función es permitir que las publicaciones y documentos gráficos se relacionen con los conjuntos sin confundir sus unidades de registro.
+La resolución patrimonial de 1999 encuadra el arte esquemático del valle en un horizonte cronológico cuyo desarrollo se sitúa desde el Neolítico medio hasta fases posteriores de la prehistoria reciente. Se trata de una propuesta general, no de la datación individual de cada pintura. Una pared con diversas figuras pudo acumular intervenciones separadas por intervalos de tiempo que no conocemos.
 
-Esta organización también ayuda a comprender la importancia de los abrigos menos conocidos. La notoriedad de las Cabras Pintadas no significa que todos los problemas de investigación del valle puedan resolverse estudiando únicamente ese conjunto.
+Por eso también debemos resistir la tentación de conectar directamente a sus autores con otros habitantes documentados siglos o milenios después.
 
-## Cuando las pinturas entraron en la ciencia
+Las Batuecas inspiraron leyendas y relatos literarios que presentaban al valle como un mundo desconocido o aislado. Nada en el hecho de que existan representaciones prehistóricas permite confirmar esas leyendas. No contamos con un hilo documental continuo desde quienes pintaron las paredes hasta las comunidades históricas.
 
-A principios del siglo XX las noticias sobre el arte rupestre de Las Batuecas comenzaron a circular en redes de investigación que superaban las fronteras españolas. La bibliografía sobre la correspondencia de Henri Breuil, Juan Cabré y Vicente Paredes señala intercambios desde 1909, con Pierre Paris en la cadena de transmisión.
+La investigación de las sociedades que dejaron esas figuras no necesita buscar una explicación en las historias posteriores. Su testimonio posee una entidad propia.
 
-La correspondencia completa todavía debe cotejarse. No podemos reconstruir con seguridad quién comunicó cada noticia primero ni atribuir a un investigador el descubrimiento absoluto de las pinturas. El conocimiento previo de los habitantes, una visita científica, una carta y una publicación son acontecimientos diferentes.
+## Un viaje que no terminó con la primera visita
 
-El catálogo del CSIC identifica el trabajo de Breuil *La Vallée peinte des Batuecas (Salamanca)* en el tomo XXIX de L'Anthropologie, correspondiente a 1918–1919, páginas 1–25. La publicación incorpora láminas plegables y aparece seguida de un estudio sobre Garcibuey.
+A comienzos del siglo XX, las noticias acerca de las pinturas de Las Batuecas empezaron a circular entre investigadores interesados en el arte prehistórico de la península ibérica.
 
-La proximidad de ambos trabajos abre una pregunta territorial: cómo se relacionaban las prospecciones en distintos puntos de la Sierra. No demuestra que los conjuntos fueran contemporáneos ni que sus autores prehistóricos pertenecieran a una misma comunidad.
+Henri Breuil, Juan Cabré y Vicente Paredes aparecen vinculados a los intercambios documentales señalados por la bibliografía; también Pierre Paris forma parte de esa red. No hemos reconstruido la totalidad de la correspondencia, y sería prematuro coronar a una de esas personas como la primera que supo de la existencia de las pinturas.
 
-La historia científica del valle es también una historia de documentos dispersos. Parte de su memoria se encuentra en revistas, archivos de correspondencia y colecciones gráficas. La [historia de las investigaciones rupestres](https://lasierradefrancia.es/lugares/las-batuecas/arte-rupestre/historia-investigaciones/) permite seguir esas pistas y distinguir las publicaciones localizadas de las examinadas íntegramente.
+El conocimiento de un habitante, la comunicación de una noticia a un investigador, su comprobación sobre el terreno y la publicación de un estudio no son actos equivalentes. El primer documento que ha sobrevivido no tiene necesariamente que corresponder al primer encuentro humano con las figuras.
 
-## Dibujar para conservar un testimonio
+Hay una historia científica del valle que podemos seguir parcialmente por las huellas que dejó fuera de él.
 
-En 1922 Francisco Benítez Mellado realizó una obra titulada *Cabras. Canchal de las Cabras Pintadas*, identificada en la Orden ECD/249/2017 con signatura ACN90B/001/01350. Se trata de un dibujo en tinta china sobre papel.
+En una revista francesa, *L'Anthropologie*, apareció en el tomo de 1918–1919 una publicación de Breuil dedicada a las pinturas de Las Batuecas. El catálogo del CSIC registra sus láminas plegables y señala que ese trabajo iba seguido de otro sobre Garcibuey.
 
-El archivo del Museo Nacional de Ciencias Naturales conserva asimismo una tabla de pinturas de Batuecas y Garcibuey, signatura ACN90B/003/01431, realizada en aguada y tinta china. La ficha indica dimensiones de 460 por 675 milímetros y una restauración en 2014.
+De pronto, unas imágenes que solo podían contemplarse físicamente en la Sierra se habían convertido en materia de discusión para una comunidad científica que podía encontrarse a cientos de kilómetros. Las publicaciones y sus ilustraciones permitían establecer comparaciones, preguntar por semejanzas y diferencias y plantear nuevas visitas de investigación.
 
-Son dos documentos diferenciados. No debemos suponer que uno deriva del otro ni que ambos reproducen las figuras con idénticos criterios. La técnica, la escala y la finalidad de cada representación forman parte de la información necesaria para interpretarla.
+Pero esa posibilidad exigía trasladar a otro soporte una información que originalmente formaba parte de una pared.
 
-Una copia antigua puede adquirir especial valor cuando una pintura se altera. Sin embargo, la comparación requiere cautela. Una figura más completa en un dibujo no demuestra automáticamente que se haya perdido pigmento desde entonces. El dibujante pudo interpretar trazos dudosos, utilizar convenciones gráficas o trabajar con una iluminación distinta.
+## El dibujo que sobrevivió a su propio siglo
 
-La conservación de los documentos sobre papel y la conservación de las superficies rupestres constituyen dos problemas relacionados, pero independientes. Restaurar una lámina no restaura la pintura que representa. Preservar ambos testimonios permite estudiar sus relaciones en el futuro.
+En 2017 el Boletín Oficial del Estado publicó la relación de obras amparadas por la garantía estatal para una exposición del Museo de Altamira. Entre ellas había un pequeño documento procedente del pasado de Las Batuecas: *Cabras. Canchal de las Cabras Pintadas*.
 
-El [catálogo de documentos gráficos](https://lasierradefrancia.es/lugares/las-batuecas/arte-rupestre/documentos-rupestres/) y la [investigación sobre la campaña de 1922](https://lasierradefrancia.es/lugares/las-batuecas/arte-rupestre/campana-1922/) desarrollan esta dimensión documental.
+En su ficha figuran un autor, Francisco Benítez Mellado; una fecha, 1922; una técnica, tinta china sobre papel, y una signatura que permite identificar la pieza en una colección científica.
 
-## Los hallazgos que ampliaron la mirada
+Son datos extraordinariamente sobrios. No nos dicen qué tiempo hacía cuando se realizó el dibujo, cuánto duró el trabajo o cómo se tomaron sus referencias. No permiten saber por sí solos si cada línea procede de la observación directa del abrigo o de un documento intermediario.
 
-Las investigaciones de Julián Bécares Pérez en los años setenta muestran que la historia arqueológica de Las Batuecas no quedó cerrada con las primeras publicaciones del siglo XX.
+Pero la ficha demuestra que no solo han sobrevivido las pinturas. También ha sobrevivido una parte de la historia de quienes se esforzaron por documentarlas.
 
-En el estudio del Covacho del Pallón, publicado en Zephyrus en 1974, Bécares remite a prospecciones anteriores de Cabré y a búsquedas realizadas junto a Antonio Viso. La dificultad de distinguir pinturas de manchas naturales forma parte del problema que describe. La observación arqueológica no consiste únicamente en encontrar una pared: requiere determinar qué elementos pueden atribuirse a una intervención humana.
+El Museo Nacional de Ciencias Naturales conserva otra pieza que amplía esa perspectiva: una tabla de pinturas de Las Batuecas y Garcibuey realizada con aguada y tinta china. Sus dimensiones, 460 por 675 milímetros, constan en el catálogo, que registra su restauración en 2014. Al contrario que la roca, una lámina puede trasladarse a una colección, estudiarse en una mesa o conservarse en condiciones controladas.
 
-En el Corral de Morcilla, estudiado en el volumen de 1975–1976, Bécares atribuye la localización del abrigo al doctor Jordá en noviembre de 1973. Registrar estas contribuciones diferenciadas permite reconocer que localizar, documentar, interpretar y publicar no son necesariamente tareas realizadas por una sola persona.
+Eso no significa que contenga todo cuanto había en la superficie original. Un dibujo implica elecciones. El observador debe decidir qué partes de un trazo son reconocibles, cómo representar el contorno, qué escala emplear y de qué manera indicar las zonas de identificación dudosa.
 
-Los dos conjuntos amplían el repertorio de formas estudiadas. En el Pallón se describe una figura humana que combina rojo y blanco; en Corral de Morcilla aparece un signo clasificado como tectiforme. Su importancia no reside únicamente en añadir motivos a un inventario, sino en abrir preguntas comparativas.
+Estas decisiones tienen enorme importancia cuando se compara una superficie pintada con un documento antiguo. Si en un dibujo aparece una línea que hoy no conseguimos reconocer en la pared, pudo haberse perdido material durante el tiempo transcurrido. Pero cabe también que el dibujante interpretase de manera diferente una mancha, completase gráficamente un trazo o dispusiese de unas condiciones de iluminación distintas.
 
-Los [expedientes del Pallón](https://lasierradefrancia.es/lugares/las-batuecas/arte-rupestre/pallon/) y del [Corral de Morcilla](https://lasierradefrancia.es/lugares/las-batuecas/arte-rupestre/corral-morcilla/) recogen las lecturas de los textos originales realizadas anteriormente. El cotejo de sus láminas sigue pendiente. No se atribuye a las figuras una datación individual que esas observaciones no permiten establecer.
+El valor de conservar la lámina y la superficie original consiste precisamente en permitir que esas hipótesis puedan examinarse.
 
-## El color que vemos y la materia que permanece
+Un dibujo de hace cien años no nos devuelve la roca al estado en que estaba entonces. Nos entrega una observación histórica de ella. Esa distinción convierte los materiales gráficos antiguos en fuentes de investigación, y no solamente en ilustraciones.
 
-Una pintura roja y una pintura blanca pueden parecer categorías sencillas. Desde el punto de vista material, la cuestión es más compleja. El color visible depende del pigmento, del soporte, de los depósitos superficiales, de la iluminación y de posibles alteraciones.
+## Los ojos de quienes siguieron buscando
 
-La figura bicolor del Pallón, descrita por Bécares en la página 292 de su trabajo de 1974, permite preguntar si ambos colores fueron aplicados en una misma intervención o en momentos diferentes. La observación visual no resuelve por sí sola esa cuestión.
+Cuando se habla de los primeros estudios del arte rupestre es fácil imaginar que, una vez publicados los principales conjuntos, la investigación del valle se había completado.
 
-Tampoco es suficiente identificar un elemento químico para determinar el origen de un color. Ese elemento podría encontrarse en la roca, en un depósito natural o en la materia aplicada. La distribución y la relación entre las capas son esenciales para interpretar los resultados.
+Las publicaciones de Julián Bécares Pérez de los años setenta muestran lo contrario.
 
-El trabajo de Bartolomé y colaboradores de 2007, dedicado a las interacciones entre soporte, pigmentos y aglutinantes, constituye una referencia especializada de especial interés. Su texto completo y los resultados por muestra siguen pendientes de comprobación en nuestro expediente. No sería riguroso atribuirle una composición concreta de los pigmentos sin recuperar esos datos.
+En 1974, en la revista *Zephyrus*, Bécares dio a conocer las pinturas del Covacho del Pallón. Relató cómo, acompañado por Antonio Viso, había examinado superficies donde los indicios no siempre resultaban fáciles de reconocer. Al describir algunas manchas, contempló la posibilidad de que fueran alteraciones naturales del soporte, asociadas a oxidaciones o al agua.
 
-La [investigación sobre color y policromía](https://lasierradefrancia.es/lugares/las-batuecas/arte-rupestre/policromia/) distingue las descripciones visuales de las identificaciones materiales. Esa separación permite formular preguntas que puedan resolverse mediante análisis autorizados, sin convertir una apariencia en una conclusión química.
+El episodio permite acercarnos al trabajo arqueológico desde un ángulo distinto del descubrimiento espectacular. Lo decisivo no es siempre encontrar una cavidad nueva. A veces es comprobar que lo que parece un resto de pintura no lo es o que un conjunto de trazos merece investigarse, sin forzar su identificación.
 
-## Proteger no significa haber terminado de conservar
+Ese mismo cuidado debe alcanzar a la historia de las investigaciones. En el estudio del Corral de Morcilla, publicado en el volumen de 1975–1976, Bécares atribuyó al doctor Jordá la localización del abrigo en noviembre de 1973 y reconoció su ayuda posterior en la documentación y el estudio.
 
-La resolución de 1999 recuerda la declaración específica de las Cabras Pintadas del 25 de abril de 1924. La Gaceta de Madrid del 7 de mayo, página 712, constituye el localizador de la disposición original, todavía pendiente de cotejo íntegro. En 2000 se declaró el valle Sitio Histórico.
+Quien encuentra un enclave, quien colabora en el registro gráfico y quien publica la investigación pueden desempeñar papeles diferentes. Reconocerlos permite comprender la ciencia como una actividad colectiva, además de hacer justicia a sus participantes.
 
-Estas referencias permiten reconocer una larga trayectoria de protección jurídica. Pero una declaración patrimonial no es un diagnóstico del estado de conservación de cada figura. La ficha CI077 menciona daños de origen humano; no proporciona en nuestro expediente una evaluación actualizada de todos los paneles.
+Entre las representaciones descritas en aquellos estudios hay una que invita especialmente a detenerse. En la página 292 de su artículo sobre el Pallón, Bécares estudia una figura roja con elementos blancos que interpreta, por su disposición, como adornos de la cabeza y de la parte inferior del cuerpo.
 
-Los procesos naturales también requieren investigación. La humedad, la alteración mineral, los cambios térmicos y la actividad biológica pueden afectar a superficies rupestres, pero no debe afirmarse que todos esos mecanismos hayan sido diagnosticados en cada abrigo de Las Batuecas.
+La presencia de dos colores constituye una observación de interés. La interpretación de esas formas como elementos de vestimenta o adorno es otro nivel de lectura. Todavía queda por saber con qué materiales se realizaron los trazos y si pertenecen exactamente al mismo momento.
 
-La responsabilidad del visitante es más sencilla que el diagnóstico científico: observar sin tocar, no humedecer las figuras para aumentar su contraste, no frotarlas, remarcarlas ni realizar calcos. Si se advierte una alteración, debe comunicarse a los responsables sin intentar corregirla.
+Lo que hoy podemos decir sobre esa figura procede de una publicación, no de una nueva visita ni de un análisis material realizado para este artículo.
 
-El itinerario habilitado hacia las Cabras Pintadas permite acercarse a una parte de este patrimonio. El inventario de conjuntos no es una autorización para buscar los restantes. La [guía de visita](https://lasierradefrancia.es/lugares/las-batuecas/visitar/guia-visita/) y el [estudio de conservación](https://lasierradefrancia.es/lugares/las-batuecas/arte-rupestre/conservacion-rupestre/) explican esta diferencia.
+No todas las preguntas pueden resolverse mirando más intensamente. Algunas exigen técnicas distintas.
 
-## Una memoria que no nos pertenece por completo
+## El color visible y el color que no vemos
 
-La roca conserva una parte de la historia natural del valle; las pinturas, una parte de la actividad humana; los dibujos y publicaciones, una parte de la historia de su investigación. Ninguna de esas memorias es completa.
+Consideremos una pintura roja. La tonalidad que percibimos depende de la materia coloreada, pero también de las características de la superficie sobre la que se encuentra y de lo que ha ocurrido desde que se aplicó.
 
-Nuestro conocimiento puede crecer mediante nuevas lecturas, análisis y comparaciones. Pero esa posibilidad depende de que las superficies y los documentos permanezcan disponibles. Una intervención irreversible puede destruir información que hoy todavía no sabemos interpretar.
+La iluminación cambia. Las superficies minerales pueden producir depósitos o alterarse. El agua, según las condiciones del soporte, puede transportar sustancias o favorecer determinados procesos químicos. Lo que llega a nuestros ojos es el resultado de múltiples factores.
 
-La conservación no es, por tanto, únicamente una obligación hacia el pasado. Es una responsabilidad hacia quienes podrán formular preguntas mejores en el futuro.
+Identificar un color en una descripción visual no equivale por ello a determinar su composición química.
 
-Las Batuecas ofrecen la posibilidad de contemplar juntas varias escalas del tiempo. Ante una pared pintada coinciden la historia geológica de la roca, la decisión de una persona prehistórica, los trabajos de generaciones de investigadores y la mirada de quien visita hoy el valle.
+Averiguar que un elemento está presente en una muestra tampoco basta para atribuirlo a la materia empleada por quien pintó. Puede formar parte de un depósito o del soporte. Interesa conocer su distribución y su relación con el resto de las capas.
 
-No conocemos todas las respuestas que guarda esa superficie. Precisamente por eso merece permanecer intacta.
+En 2007 se publicó un trabajo especializado de Bartolomé y colaboradores dedicado a estudiar las relaciones entre el soporte rocoso y los materiales pictóricos de Las Batuecas. Su referencia está incorporada en el Atlas, pero todavía no hemos cotejado íntegramente sus resultados por muestra. No podemos asignar una composición concreta a una pintura basándonos únicamente en el título de la investigación.
+
+A veces se habla de la ciencia como si consistiera en disponer de una máquina que da la respuesta que falta. Lo que determina la utilidad de un análisis es, en buena medida, la calidad de la pregunta y la interpretación fundada de sus resultados.
+
+Y hay una condición previa: que el objeto que deseamos estudiar continúe existiendo.
+
+## Quince y más de noventa: contar el patrimonio
+
+Una resolución de 1999 relacionada con la declaración del valle como Sitio Histórico enumera quince conjuntos rupestres. El inventario geológico CI077, en cambio, se refiere a más de noventa abrigos, cavidades y puntos con manifestaciones pictóricas.
+
+Si tomásemos el primer número como un recuento de lugares conocidos en 1999 y el segundo como el mismo recuento actualizado, podríamos deducir una evolución espectacular del número de descubrimientos.
+
+No tenemos base suficiente para hacerlo.
+
+Una denominación puede reunir distintas superficies. Un abrigo puede contener varios paneles. Un motivo individual no equivale a un conjunto arqueológico. Además, las dos fuentes tienen objetivos diferentes y no está garantizada una correspondencia exacta entre sus ámbitos.
+
+La historia del conocimiento arqueológico necesita identificar qué está contando antes de calcular cuánto ha crecido. El [inventario del Atlas](https://lasierradefrancia.es/lugares/las-batuecas/inventario-arqueologico/) conserva los nombres de la resolución de 1999 como unidades documentales, sin pretender por ello sustituir los inventarios arqueológicos especializados.
+
+Una cifra elevada tampoco debería convertirse en una invitación a buscar lugares fuera de las visitas habilitadas. El valor de un conjunto patrimonial no depende de la posibilidad de recorrerlo por completo.
+
+## El tiempo que queda por delante
+
+Las mismas propiedades del abrigo que contribuyeron a preservar los trazos durante tanto tiempo pueden no ser suficientes para asegurar su futuro.
+
+La resolución de 1999 recuerda la protección específica de las Cabras Pintadas mediante decreto de 25 de abril de 1924. En 2000, el Valle de las Batuecas fue declarado Sitio Histórico. La protección jurídica reconoce el valor del patrimonio y establece un marco para su tutela, pero no determina por sí sola el estado material de cada figura.
+
+La ficha geológica CI077 recoge observaciones sobre daños causados por comportamientos humanos. No equivale a un informe de conservación actualizado de cada superficie. Hay también procesos naturales de alteración que necesitan ser evaluados mediante estudios específicos.
+
+En nuestra vida ordinaria estamos acostumbrados a tocar las cosas para conocerlas mejor. La roca pintada requiere otra actitud: mirar sin tocar, sin intentar limpiar ni humedecer la pintura y sin realizar calcos. No hace falta que una figura se aprecie perfectamente para que merezca ser conservada.
+
+Supongamos que en el futuro los especialistas desarrollan una técnica capaz de resolver alguna cuestión que hoy permanece abierta. Podría ayudar a conocer mejor las intervenciones superpuestas, la procedencia de los pigmentos o una fase del deterioro de una superficie.
+
+La posibilidad de formular esas preguntas dependerá, entre otras cosas, de que las evidencias materiales que necesitamos para responderlas sigan disponibles.
+
+La conservación es una forma de transmitir oportunidades a personas que todavía no han llegado.
+
+## Volver a mirar
+
+Cuando miramos una pared con pinturas rupestres, se encuentran en nuestra mirada historias de duraciones muy distintas.
+
+La de la roca, que procede de un pasado geológico remoto; la de las personas que realizaron las pinturas, de las que sabemos todavía muy poco; la de los hombres y mujeres que han dedicado parte de su vida a investigarlas y conservarlas; y la nuestra, que por unos instantes entra en contacto con todas las demás.
+
+No podemos asistir al momento de la pintura. No podemos preguntar a sus autores qué pretendían representar. Tal vez nunca sepamos si nuestra manera de interpretar alguna de sus imágenes guarda relación con la intención que tuvieron al realizarlas.
+
+Pero podemos aprender a mirar mejor. Podemos reconocer que hay un pasado del que no conocemos más que unos pocos trazos y que, precisamente por ello, no estamos autorizados a completarlo con cualquier historia.
+
+En Las Batuecas, la memoria del tiempo no es un libro entero. Es una página de piedra que alguien dejó sin explicación y que ha llegado hasta nosotros.
+
+Tenemos el privilegio de poder leer una parte. Nuestra responsabilidad es no escribir encima.
 
 ## Fuentes y alcance
 
-Ensayo documental elaborado a partir de las investigaciones existentes del atlas. No constituye una nueva inspección arqueológica, una datación de figuras ni un examen instrumental.
+Divulgación geológica y arqueológica con perspectiva narrativa. No se recrean biografías prehistóricas, ni se afirma haber realizado nuevas prospecciones, dataciones o análisis. Las descripciones de motivos se atribuyen a las publicaciones correspondientes. No se reproducen itinerarios hacia enclaves sensibles, coordenadas ni imágenes sin autorización.
 
-- [IGME, lugar de interés geológico CI077](https://info.igme.es/ielig/LIGInfo.aspx?codigo=CI077).
-- [Resolución de incoación de 1999](https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-4615) y [declaración de 2000](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2000-14223).
-- [Breuil, catálogo CSIC](https://simurg.csic.es/view/990001001030204201/les-peintures-rupestres-d-espagne), registro bibliográfico.
-- [Orden ECD/249/2017](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-3015) y [tabla histórica MNCN](https://simurg.csic.es/view/990001313310304201).
-- Julián Bécares, [Covacho del Pallón, 1974](https://revistas.usal.es/uno/index.php/0514-7336/es/article/download/1953/2009/4764) y [Corral de Morcilla, 1975–1976](https://revistas.usal.es/uno/index.php/0514-7336/it/article/download/442/616/1325).
-- Bartolomé y colaboradores, Técnicas analíticas aplicadas a las pinturas rupestres de Las Batuecas, Restaurar la Memoria II (2007), pp. 1117–1133: referencia pendiente de lectura completa.
+- IGME-CSIC, [Inventario Español de Lugares de Interés Geológico, CI077: Valle de Las Batuecas](https://info.igme.es/ielig/LIGInfo.aspx?codigo=CI077).
+- BOE, [resolución de 26 de enero de 1999](https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-4615) y [Decreto 92/2000, declaración de Sitio Histórico](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2000-14223).
+- CSIC, [catálogo de las publicaciones de Breuil y otros autores](https://simurg.csic.es/view/990001001030204201/les-peintures-rupestres-d-espagne), *L'Anthropologie*, 1909–1919.
+- BOE, [Orden ECD/249/2017](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-3015); CSIC, [tabla cronológica conservada en el MNCN](https://simurg.csic.es/view/990001313310304201).
+- Julián Bécares Pérez, [Nuevas pinturas en las Batuecas: el Covacho del Pallón](https://revistas.usal.es/uno/index.php/0514-7336/es/article/download/1953/2009), *Zephyrus*, 25 (1974), especialmente p. 292; [Pinturas del Corral de Morcilla](https://revistas.usal.es/uno/index.php/0514-7336/it/article/view/442), vols. 26–27 (1975–1976), ficha y resumen.
+- Bartolomé y colaboradores, *Técnicas analíticas aplicadas a las pinturas rupestres de Las Batuecas*, *Restaurar la Memoria II* (2007), pp. 1117–1133: referencia recuperada del Atlas; lectura completa pendiente.
 
-Los grados de acceso, las discrepancias y las cuestiones abiertas se detallan en los expedientes de [arte rupestre](https://lasierradefrancia.es/lugares/las-batuecas/arte-rupestre/). No se publican coordenadas sensibles ni reproducciones sin derechos comprobados.
+Para profundizar: [geología del valle](https://lasierradefrancia.es/lugares/las-batuecas/geologia/), [arte rupestre](https://lasierradefrancia.es/lugares/las-batuecas/arte-rupestre/), [historia de las investigaciones](https://lasierradefrancia.es/lugares/las-batuecas/historia-investigaciones/), [documentos gráficos](https://lasierradefrancia.es/lugares/las-batuecas/documentos-rupestres/) y [conservación rupestre](https://lasierradefrancia.es/lugares/las-batuecas/conservacion-rupestre/), Atlas Sierra de Francia.
+
+Cotejo documental digital de las fichas y textos señalados: 21 de diciembre de 2026. La lectura integral de la correspondencia histórica, el cotejo gráfico de las láminas y los resultados analíticos permanecen pendientes.
