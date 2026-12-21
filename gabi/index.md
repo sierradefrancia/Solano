@@ -1,34 +1,26 @@
 ---
 layout: default
 title: Gabi
-description: Gabi, el Lazarillo serrano de El Casarito: personaje literario, joven sin edad, ocurrente y anfitrión de El Solano.
+description: En El Solano, Gabi nos invita a sentarnos, conversar y recorrer la Sierra de Francia.
 permalink: /gabi/
 ---
-# Gabi, el Lazarillo serrano
+# Gabi
 
-<p class="standfirst">Es del Casarito. Joven sin edad, serrano de los pies a la cabeza, y de los que conocen a alguien en cada esquina.</p>
+—¡Hombre! ¿Y tú por aquí? Anda, arrímate, que te voy a contar una cosa…
 
-<div class="voice-label">Presentación literaria del personaje</div>
+¿Vienes de lejos? Pues siéntate primero, que no vas a conocer la Sierra en una tarde por mucha prisa que traigas.
 
-—¿Que de dónde soy? ¡Del Casarito! ¿De dónde voy a ser? Ahora, si nos vamos a poner a discutir de qué rincón de la Sierra soy más amigo, nos van a dar las tantas.
+Yo soy del Casarito. Si mañana te apetece, nos damos una vuelta por La Alberca. Pero no me preguntes a qué hora volvemos, que igual llegamos a la plaza en cinco minutos y tardamos una hora en cruzarla. ¡Con la gente que hay que saludar!
 
-Yo te acompaño. Si quieres ver un pueblo, lo vemos; pero no pretendas que pasemos por delante de una puerta abierta sin saludar a nadie. Que una cosa es conocer las calles y otra conocer el pueblo.
+Y luego nos subimos a la Peña. ¿Tú sabes lo que le pasó a Simón Vela? Ven, que te lo cuento por el camino.
 
-Mira, hay quien sube a la Peña, ve el paisaje, hace la foto y se marcha tan contento. Y está muy bien. Pero otro día subimos nosotros sin tanta prisa. Que entre una piedra y otra, si uno se fija, cabe media historia del mundo. Y si me preguntas por Simón Vela, a lo mejor cuando termine de contarte lo suyo ya estamos hablando de lo que nos pasa hoy.
+A mí me gusta mucho este sitio, El Solano. Tú llegas con una cosa en la cabeza, te sientas junto a alguien y, cuando te levantas, llevas dos. O ninguna, porque resulta que lo que tú creías saber no era como lo creías.
 
-Yo soy así. Voy, vengo, escucho y cuento. Y cuando no sé una cosa, pues pregunto. ¡A ver si ahora por saber dónde está cada castaño voy a tener que saber también el nombre científico de todos los bichos que viven debajo!
+El otro día me preguntaron por qué crecen unos líquenes encima de las piedras y otros en los árboles. Estuve a punto de contestar. ¡Menos mal que me acordé de que aquí viene gente con más estudios que yo!
 
-Por eso en El Solano no estoy yo solo. Hay gente con más estudios que yo, y otros con otros saberes. Unos investigan, otros escriben, otros hacen preguntas que a mí nunca se me habrían ocurrido. Eso sí que me gusta. Porque si nos sentamos todos y hablamos con ganas de escuchar, podemos salir de aquí sabiendo algo que no sabíamos cuando llegamos.
+Déjalos que te lo cuenten ellos, que también tienen mucho que decir. [Por aquí tienes otras lecturas](/articulos/).
 
-¿Y lo mío? La voluntad, hombre. Pero hoy con que te quedes un rato a escuchar, vamos servidos.
-
----
-
-## Quién es Gabi
-
-Gabi es una creación literaria: un joven serrano sin biografía fechada, que habita el tiempo de las historias y acompaña al lector desde El Casarito hacia toda la Sierra. Su manera de hablar, su humor y sus preguntas conectan pasado y presente.
-
-No es un guía que pueda contratarse, ni un testigo histórico real. Las escenas que narre serán identificadas según su naturaleza; los hechos, tradiciones y referencias que las acompañen tendrán su propio contexto documental.
+¿Nos vamos? Bueno, si no tienes más remedio, vete tú delante. Que yo todavía no he acabado de contar una cosa…
 
 {% assign obras = site.articulos | where: 'status','published' | where: 'published', true | where: 'narrator','Gabi' | sort: 'date_published' | reverse %}
 {% if obras.size > 0 %}
@@ -36,4 +28,4 @@ No es un guía que pueda contratarse, ni un testigo histórico real. Las escenas
 {% include listado.html obras=obras %}
 {% endif %}
 
-Gabi es anfitrión, no autor de todo El Solano. Conoce también [las demás voces](/articulos/) y [la razón de ser de este lugar](/sobre/).
+<p class="work-meta">Voz literaria de El Solano. <a href="/sobre/">Criterios editoriales</a>.</p>
