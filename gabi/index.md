@@ -3,8 +3,21 @@ layout: default
 title: Gabi
 description: En El Solano, Gabi nos invita a sentarnos, conversar y recorrer la Sierra de Francia.
 permalink: /gabi/
+illustration:
+  src: /assets/images/gabi/gabi-en-el-casarito.webp
+  alt: "Gabi bajo un roble de El Casarito con la Peña de Francia al fondo."
+  width: 1536
+  height: 1024
+  credit: "El Solano"
+  license: "Uso editorial"
+  method: "Ilustración de ficción en estilo acuarela, generada con IA"
 ---
 # Gabi, el "lazarillo" serrano
+
+<figure>
+  <img src="{{ page.illustration.src | relative_url }}" alt="{{ page.illustration.alt | escape }}" width="1536" height="1024" decoding="async">
+  <figcaption>{{ page.illustration.credit | escape }} · {{ page.illustration.method | escape }}</figcaption>
+</figure>
 
 —¡Hombre! ¿Y tú por aquí? Anda, arrímate, que te voy a contar una cosa…
 

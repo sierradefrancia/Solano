@@ -17,6 +17,16 @@ series: paseos-con-gabi
 series_order: 1
 date_published: 2026-12-21
 last_modified_at: 2026-12-21
+illustration:
+  src: /assets/images/gabi/gabi-en-la-alberca.webp
+  alt: "Gabi junto al crucero y la fuente de piedra de la Plaza Mayor de La Alberca, con sus soportales y casas de entramado de madera."
+  width: 1536
+  height: 1024
+  credit: "El Solano · fotografía de referencia: Luis Daniel Carbia Cabeza (2013)"
+  license: "CC BY 2.0 (fotografía de referencia)"
+  license_url: https://creativecommons.org/licenses/by/2.0/
+  method: "Adaptación artística en acuarela generada con IA; Gabi es una incorporación ficticia"
+  source: https://commons.wikimedia.org/wiki/File:La_Alberca_-_Plaza_Mayor.jpg
 atlas_sources:
   - url: https://lasierradefrancia.es/pueblos/conjuntos-historicos/la-alberca/
     title: "La Alberca"
