@@ -20,7 +20,7 @@ atlas_sources:
     function: "Edición de origen; última revisión consignada 2026-11-25. Punto de partida de la edición narrativa; cotejo del artículo técnico, AEMET, IGN y SAIH Duero."
 ---
 
-31. 10. 40. 4. 6. 0.
+**31. 10. 40. 4. 6. 0.**
 
 Seis grupos de cifras. Nada especialmente llamativo para quien se encuentre con ellos en una vieja publicación. Y, sin embargo, esos números habían viajado por el aire desde uno de los lugares más singulares de la Sierra de Francia.
 
