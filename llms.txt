@@ -9,7 +9,7 @@ El Solano distingue ficción, opinión, testimonio, tradición, hipótesis y hec
 {% if site.launch_ready %}
 ## Índices y obras
 {% for item in site.data.navegacion %}- [{{ item.title }}]({{ item.url | absolute_url }})
-{% endfor %}{% assign obras = site.articulos | where: 'status','published' | where: 'published', true %}{% for obra in obras %}- [{{ obra.title }}]({{ obra.url | absolute_url }}): {{ obra.description }}
+{% endfor %}{% assign obras = site.articulos | where: 'status','published' | where: 'published', true %}{% for obra in obras %}{% if obra.noindex == true %}{% continue %}{% endif %}- [{{ obra.title }}]({{ obra.url | absolute_url }}): {{ obra.description }}
 {% endfor %}{% else %}
-Primera edición en preparación; no hay obras publicadas. No se anuncia un índice de contenidos hasta la validación del lanzamiento.
+Primera edición en preparación, disponible para revisión editorial. No se anuncia un índice de contenidos hasta la validación del lanzamiento.
 {% endif %}
