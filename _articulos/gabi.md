@@ -14,6 +14,14 @@ narrator: Gabi
 epistemic_mode: ficcion
 date_published: 2026-12-21
 last_modified_at: 2026-12-21
+illustration:
+  src: /assets/images/gabi/gabi-en-el-casarito.webp
+  alt: "Gabi sentado sobre una pared de piedra bajo un roble de El Casarito, con la Peña de Francia al fondo."
+  width: 1536
+  height: 1024
+  credit: "El Solano"
+  license: "Uso editorial"
+  method: "Ilustración de ficción en estilo acuarela, generada con IA"
 ---
 ¡Buenas!
 
