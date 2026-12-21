@@ -81,7 +81,7 @@ atlas_sources:
 ---
 —¿Venís a ver al conde?
 
-No pongáis esa cara, que si supiera dónde anda tampoco iba yo a estropearle la visita. Pero ya que habéis llegado a Miranda, os voy a enseñar dónde tenía el castillo. Bueno, ése ya lo estáis viendo. Lo difícil es mirar hacihacia este lao sin verlo.
+No pongáis esa cara, que si supiera dónde anda tampoco iba yo a estropearle la visita. Pero ya que habéis llegado a Miranda, os voy a enseñar dónde tenía el castillo. Bueno, ése ya lo estáis viendo. Lo difícil es mirar hacia este lao sin verlo.
 
 Venga, acercaos aquí, a la plaza. Desde este sitio podemos empezar a conocer la villa. No hace falta que vayamos a buscar primero un cartel que diga «Edad Media». Hemos de atravesar una de sus puertas para meternos en el pueblo, y eso a mí siempre me cuesta un poco de trabajo hacerlo sin entretenerme.
 
