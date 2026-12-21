@@ -35,7 +35,7 @@ Lo malo es cuando alguien te pregunta de dónde vienes.
 
 —De dar una vuelta.
 
-—¿Por dónde?
+—¿Por ande?
 
 —Pues por ahí.
 
@@ -49,7 +49,7 @@ Algunos son anchos y cómodos. Otros se van estrechando hasta que parece que el 
 
 A veces encuentras una pared de piedra en mitad del bosque y te quedas pensando qué habría allí antes. Porque las piedras no se colocaron solas. Alguien tuvo que llevarlas, levantarlas y decidir que aquello merecía el trabajo.
 
-Ahora pasamos por delante y, si acaso, nos sentamos un rato encima.
+Ahora pasamos por delante y, si acaso, nos sentamos un ratín encima.
 
 Hay sitios que hoy parecen monte de toda la vida y que no siempre fueron así. Por aquí se ha trabajao mucho la tierra, se han cuidao animales, se ha recogido leña y se han aprovechao los frutos del bosque.
 
@@ -75,7 +75,7 @@ Me gusta mirarles el tronco. Tienen agujeros, arrugas, ramas que han perdido y o
 
 No todos los castaños son iguales. Eso lo saben bien los que han recogido castañas toda la vida. Hay distintas variedades, distintas maneras de cuidarlos y hasta discusiones sobre cuáles son mejores.
 
-Yo, cuando están asadas y calentitas, tampoco me pongo demasiado exigente.
+A las asadas hay quien las llama calboches. Yo, cuando están calentinas y me las dan recién sacás de la lumbre, tampoco me pongo demasiado exigente.
 
 Lo curioso es pensar en la gente que los plantó o los injertó. Muchos no llegarían a verlos como los vemos nosotros. Hicieron un trabajo del que disfrutarían otros, seguramente sin saber quiénes serían.
 
@@ -157,7 +157,7 @@ Tenemos piedras, árboles, veredas, fuentes y un montón de historias. Algunas l
 
 A mí me gustan mucho las cosas pequeñas.
 
-Una bellota que ha empezado a echar raíz, un pájaro que no consigo reconocer, una piedra con una forma rara o un camino por el que nunca me había metido.
+Una bellota que ha empezado a echar raíz, un pillisqui de esos del pecho colorao, una bollágara, de esas bolitas que salen en los robles, o un camino por el que nunca me había metido.
 
 Hay quien me dice que me entretengo con cualquier cosa.
 
@@ -189,13 +189,13 @@ Luego llega el invierno.
 
 Los árboles se quedan desnudos y se ven cosas que durante el resto del año están escondidas. Las paredes de piedra aparecen entre los troncos, el paisaje se abre y las montañas parecen más cercanas.
 
-Cuando nieva, todo cambia otra vez.
+Cuando nieva, todo cambia otra vez. Y hay mañanas en las que se te quedan las manos engarañás de frío. Ahí sí que dan ganas de arrimarse a la lumbre.
 
 Y después viene la primavera, que aquí parece que tiene prisa por recuperar el tiempo perdido. Brotan las hojas, aparecen las flores y se llenan de vida rincones que hacía unas semanas parecían dormidos.
 
 En verano, cuando aprieta el calor, se agradece mucho la sombra de los árboles.
 
-Hay gente que viene buscando el sol y acaba buscando un roble.
+Hay gente que viene buscando el sol y acaba buscando un roble. Y otros, a cuenta de una buena tronera, acaban resguardándose donde pueden. ¡Anda que no cambia el tiempo por aquí!
 
 A mí me gustan todas las estaciones. Aunque cuando estoy pasando frío me gusta más el verano, y cuando estoy pasando calor me acuerdo mucho del invierno.
 
@@ -233,7 +233,7 @@ Yo os contaré lo que sepa, lo que vea y lo que me cuenten. Y cuando no sepa alg
 
 También hay gente por aquí con muchos más estudios que yo. En el Solano encontraréis cosas que os contarán ellos mucho mejor de lo que podría hacerlo yo.
 
-Que no voy a estar metido en todos los charcos.
+Que no voy a estar metido en to los charcos.
 
 Aunque alguno pisaré, seguro.
 
@@ -281,7 +281,7 @@ Pero iremos poco a poco.
 
 Que tampoco vamos a contarlo todo el primer día.
 
-Si alguna vez pasáis por el Casarito, levantad un poco el pie del acelerador. Y si tenéis tiempo, parad un rato.
+Si alguna vez pasáis por el Casarito, levantad un poco el pie del acelerador. Y si tenéis tiempo, arrimaos un rato.
 
 Igual nos encontramos.
 
