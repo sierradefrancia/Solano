@@ -19,12 +19,12 @@ date_published: 2026-12-21
 last_modified_at: 2026-12-21
 illustration:
   src: /assets/images/gabi/mogarraz-fachadas.webp
-  alt: "Fachadas tradicionales de Mogarraz con retratos de vecinos, balcones floridos y entramados de piedra y madera."
+  alt: "Gabi contempla los retratos de los vecinos en las fachadas tradicionales y los balcones floridos de Mogarraz."
   width: 1536
-  height: 1020
-  credit: "Fotografía aportada por la dirección de El Solano"
+  height: 1024
+  credit: "El Solano · fotografía aportada por la dirección"
   license: "Uso autorizado por dirección"
-  method: "Fotografía documental, sin recreación pictórica"
+  method: "Adaptación artística en acuarela generada con IA sobre fotografía documental; Gabi es una incorporación ficticia"
 atlas_sources:
   - url: https://lasierradefrancia.es/pueblos/conjuntos-historicos/mogarraz/
     title: "Mogarraz"
