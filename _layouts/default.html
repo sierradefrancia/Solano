@@ -14,7 +14,8 @@
   <meta property="og:site_name" content="El Solano">
   {% if page.illustration.src %}<meta property="og:image" content="{{ page.illustration.src | absolute_url }}">{% endif %}
   <meta name="theme-color" content="#F4EFE4">
-  <link rel="stylesheet" href="{{ '/assets/css/solano-v1.css' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="64x64" href="{{ '/assets/img/brand/favicon-solano.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/solano-v1.css' | relative_url }}?v=brand-1">
   <style>img{max-width:100%;height:auto}figure{max-width:100%;margin-inline:0}.masthead-inner>*,.editorial-grid>*,.reading>*{min-width:0}body{overflow-wrap:break-word}</style>
   {% if page.url == '/' %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"El Solano","url":{{ '/' | absolute_url | jsonify }},"inLanguage":"es","description":{{ site.description | jsonify }},"publisher":{"@type":"Organization","name":"Camping Sierra de Francia SLU"}}</script>{% endif %}
   {% if page.layout == 'articulo' and page.status == 'published' and page.published == true %}
@@ -25,7 +26,7 @@
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="masthead">
     <div class="masthead-inner">
-      <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="El Solano, inicio">El Solano<span>SIERRA DE FRANCIA</span></a>
+      <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="El Solano, inicio"><img class="brand-logo" src="{{ '/assets/img/brand/logo-solano.webp' | relative_url }}" width="640" height="257" alt="El Solano · Sierra de Francia" decoding="async"></a>
       <nav aria-label="Navegación principal">{% assign section = page.url | remove_first: '/' | split: '/' | first %}{% assign section_url = section | prepend: '/' | append: '/' %}{% for item in site.data.navegacion %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif item.url == section_url %} aria-current="location"{% endif %}>{{ item.title }}</a>{% endfor %}</nav>
     </div>
   </header>
