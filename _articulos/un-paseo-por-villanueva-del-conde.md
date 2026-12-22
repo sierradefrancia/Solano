@@ -17,6 +17,14 @@ series: paseos-con-gabi
 series_order: 6
 date_published: 2026-12-21
 last_modified_at: 2026-12-21
+illustration:
+  src: /assets/images/gabi/gabi-en-villanueva.webp
+  alt: "Gabi pasea bajo los soportales de Villanueva del Conde y observa el entramado de madera sobre las columnas de granito."
+  width: 1536
+  height: 1024
+  credit: "El Solano · fotografía de referencia de la dirección"
+  license: "Uso autorizado por dirección"
+  method: "Adaptación artística en acuarela generada con IA sobre fotografía documental; Gabi es una incorporación ficticia"
 atlas_sources:
   - url: https://lasierradefrancia.es/pueblos/conjuntos-historicos/villanueva-del-conde/
     title: "Villanueva del Conde"
