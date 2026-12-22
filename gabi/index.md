@@ -16,7 +16,6 @@ illustration:
 
 <figure>
   <img src="{{ page.illustration.src | relative_url }}" alt="{{ page.illustration.alt | escape }}" width="1536" height="1024" decoding="async">
-  <figcaption>{{ page.illustration.credit | escape }} · {{ page.illustration.method | escape }}</figcaption>
 </figure>
 
 —¡Hombre! ¿Y tú por aquí? Anda, arrímate, que te voy a contar una cosa…

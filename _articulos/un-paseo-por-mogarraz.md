@@ -17,6 +17,14 @@ series: paseos-con-gabi
 series_order: 2
 date_published: 2026-12-21
 last_modified_at: 2026-12-21
+illustration:
+  src: /assets/images/gabi/mogarraz-fachadas.webp
+  alt: "Fachadas tradicionales de Mogarraz con retratos de vecinos, balcones floridos y entramados de piedra y madera."
+  width: 1536
+  height: 1020
+  credit: "Fotografía aportada por la dirección de El Solano"
+  license: "Uso autorizado por dirección"
+  method: "Fotografía documental, sin recreación pictórica"
 atlas_sources:
   - url: https://lasierradefrancia.es/pueblos/conjuntos-historicos/mogarraz/
     title: "Mogarraz"
