@@ -6,7 +6,7 @@ slug: un-paseo-por-miranda-del-castanar
 editorial_id: GABI-ART-004
 status: published
 published: true
-noindex: true
+noindex: false
 genre: relato
 themes: ["paisaje-y-territorio", "cultura-y-patrimonio", "historia-y-memoria", "gastronomia-y-saberes"]
 primary_place: miranda-del-castanar

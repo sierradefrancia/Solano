@@ -6,7 +6,7 @@ slug: un-paseo-por-mogarraz
 editorial_id: GABI-ART-003
 status: published
 published: true
-noindex: true
+noindex: false
 genre: relato
 themes: ["paisaje-y-territorio", "cultura-y-patrimonio", "historia-y-memoria", "gastronomia-y-saberes"]
 primary_place: mogarraz

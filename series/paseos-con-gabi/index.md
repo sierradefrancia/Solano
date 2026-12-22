@@ -5,7 +5,7 @@ description: "Acompaña a Gabi por los pueblos y paisajes de la Sierra de Franci
 permalink: /series/paseos-con-gabi/
 series_id: paseos-con-gabi
 status: published
-noindex: true
+noindex: false
 narrator: Gabi
 ---
 —Vente, que vamos a dar una vuelta. Pero no me metas prisa, ¿eh?

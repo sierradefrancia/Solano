@@ -6,7 +6,7 @@ slug: un-paseo-por-la-pena-de-francia
 editorial_id: GABI-ART-008
 status: published
 published: true
-noindex: true
+noindex: false
 genre: relato
 themes: ["paisaje-y-territorio", "cultura-y-patrimonio", "historia-y-memoria"]
 primary_place: pena-de-francia

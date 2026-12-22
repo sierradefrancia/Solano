@@ -6,7 +6,7 @@ slug: un-paseo-por-san-martin-del-castanar
 editorial_id: GABI-ART-005
 status: published
 published: true
-noindex: true
+noindex: false
 genre: relato
 themes: ["paisaje-y-territorio", "cultura-y-patrimonio", "historia-y-memoria"]
 primary_place: san-martin-del-castanar

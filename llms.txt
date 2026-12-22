@@ -11,7 +11,8 @@ El Solano distingue ficción, opinión, testimonio, tradición, hipótesis y hec
 {% for item in site.data.navegacion %}{% if item.url == '/buscar/' %}{% continue %}{% endif %}- [{{ item.title }}]({{ item.url | absolute_url }})
 {% endfor %}- [Sobre El Solano]({{ '/sobre/' | absolute_url }})
 {% assign temas = site.pages | where:'layout','tema' %}{% for tema in temas %}- [{{ tema.title }}]({{ tema.url | absolute_url }})
-{% endfor %}{% assign obras = site.articulos | where: 'status','published' | where: 'published', true %}{% for obra in obras %}{% if obra.noindex == true %}{% continue %}{% endif %}- [{{ obra.title }}]({{ obra.url | absolute_url }}): {{ obra.description }}
+{% endfor %}{% assign series = site.pages | where:'layout','serie' | where:'status','published' %}{% for serie in series %}{% if serie.noindex != true %}- [{{ serie.title }}]({{ serie.url | absolute_url }})
+{% endif %}{% endfor %}{% assign obras = site.articulos | where: 'status','published' | where: 'published', true %}{% for obra in obras %}{% if obra.noindex == true %}{% continue %}{% endif %}- [{{ obra.title }}]({{ obra.url | absolute_url }}): {{ obra.description }}
 {% endfor %}{% else %}
 Primera edición en preparación, disponible para revisión editorial. No se anuncia un índice de contenidos hasta la validación del lanzamiento.
 {% endif %}

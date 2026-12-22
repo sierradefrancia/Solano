@@ -5,7 +5,7 @@ baseurl: ""
 lang: es
 timezone: Europe/Madrid
 markdown: kramdown
-launch_ready: false
+launch_ready: true
 collections:
   articulos:
     output: true

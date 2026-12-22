@@ -6,7 +6,7 @@ slug: un-paseo-por-villanueva-del-conde
 editorial_id: GABI-ART-007
 status: published
 published: true
-noindex: true
+noindex: false
 genre: relato
 themes: ["paisaje-y-territorio", "cultura-y-patrimonio", "historia-y-memoria"]
 primary_place: villanueva-del-conde

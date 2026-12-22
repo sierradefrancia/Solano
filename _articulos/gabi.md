@@ -6,7 +6,7 @@ slug: gabi
 editorial_id: GABI-ART-001
 status: published
 published: true
-noindex: true
+noindex: false
 genre: relato
 themes: ["paisaje-y-territorio", "cultura-y-patrimonio", "historia-y-memoria"]
 atlas_entities: []

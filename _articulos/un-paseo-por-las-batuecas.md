@@ -6,7 +6,7 @@ slug: un-paseo-por-las-batuecas
 editorial_id: GABI-ART-009
 status: published
 published: true
-noindex: true
+noindex: false
 genre: relato
 themes: ["paisaje-y-territorio", "cultura-y-patrimonio", "historia-y-memoria"]
 primary_place: valle-de-las-batuecas
