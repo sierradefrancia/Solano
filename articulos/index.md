@@ -8,9 +8,12 @@ permalink: /articulos/
 
 <p class="standfirst">Cada historia encuentra su manera de ser contada. El Solano reúne obras con perspectivas diversas, no una colección de fichas ni una lista de noticias.</p>
 
+<p><a class="button outline" href="{{ '/buscar/' | relative_url }}">Buscar y filtrar artículos</a></p>
+<p><a href="{{ '/temas/' | relative_url }}">Explorar por temas</a> · <a href="{{ '/gabi/' | relative_url }}">Historias de Gabi</a></p>
+
 {% assign obras = site.articulos | where: 'status','published' | where: 'published', true | sort: 'date_published' | reverse %}
 {% if obras.size > 0 %}
-{% include listado.html obras=obras %}
+{% include listado.html obras=obras heading='h2' %}
 {% else %}
 La primera selección de obras se está preparando. Solo aparecerán aquí piezas terminadas, revisadas y disponibles para leer.
 {% endif %}

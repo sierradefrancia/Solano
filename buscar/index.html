@@ -1,0 +1,20 @@
+---
+layout: default
+title: Buscar
+description: Encuentra relatos, ensayos, reportajes y otras lecturas de El Solano.
+permalink: /buscar/
+noindex: true
+---
+<h1>Buscar en El Solano</h1>
+<form id="search-form" class="search-form" role="search" action="{{ '/buscar/' | relative_url }}" method="get">
+<label for="q">Palabra, lugar o personaje</label>
+<div class="search-row"><input type="search" id="q" name="q" placeholder="Mogarraz, Simón Vela…" autocomplete="off"><button type="submit" class="button">Buscar</button></div>
+<div class="search-filters">
+<div><label for="genero">Género</label><select id="genero" name="genero"><option value="">Todos</option>{% assign obras = site.articulos | where:'status','published' | where:'published',true %}{% for genero in site.data.taxonomias.generos %}{% assign candidatas = obras | where:'genre',genero[0] %}{% if candidatas.size > 0 %}<option value="{{ genero[0] | escape }}">{{ genero[1] | escape }}</option>{% endif %}{% endfor %}</select></div>
+<div><label for="tema">Tema</label><select id="tema" name="tema"><option value="">Todos</option>{% for tema in site.data.taxonomias.temas %}<option value="{{ tema[0] | escape }}">{{ tema[1] | escape }}</option>{% endfor %}</select></div>
+</div>
+</form>
+<p id="search-status" class="work-meta" role="status" aria-live="polite">Cargando el índice de artículos…</p>
+<ul id="search-results" class="works"></ul>
+<noscript><p>El buscador requiere JavaScript. Puedes consultar <a href="{{ '/articulos/' | relative_url }}">todos los artículos</a> o explorar <a href="{{ '/temas/' | relative_url }}">por temas</a>.</p></noscript>
+<script defer src="{{ '/assets/js/buscar.js' | relative_url }}" data-index="{{ '/buscar/indice.json' | relative_url }}"></script>

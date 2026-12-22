@@ -1,7 +1,7 @@
 {% if include.obras.size > 0 %}
 <ul class="works">
 {% for obra in include.obras %}
-  <li><a href="{{ obra.url | relative_url }}"><h3>{{ obra.title | escape }}</h3></a><p>{{ obra.description | escape }}</p><p class="work-meta">{% if obra.genre %}{{ site.data.taxonomias.generos[obra.genre] | default: obra.genre | escape }}{% endif %}{% if obra.author %} · {{ obra.author | escape }}{% endif %}{% if obra.date_published %} · <time datetime="{{ obra.date_published | date: '%Y-%m-%d' }}">{{ obra.date_published | date: '%d/%m/%Y' }}</time>{% endif %}</p></li>
+  <li><a href="{{ obra.url | relative_url }}">{% if include.heading == 'h2' %}<h2>{{ obra.title | escape }}</h2>{% else %}<h3>{{ obra.title | escape }}</h3>{% endif %}</a><p>{{ obra.description | escape }}</p><p class="work-meta">{% if obra.genre %}{{ site.data.taxonomias.generos[obra.genre] | default: obra.genre | escape }}{% endif %}{% if obra.narrator %} · {{ obra.narrator | escape }}{% endif %}{% if obra.author %} · {{ obra.author | escape }}{% endif %}{% if obra.date_published %} · <time datetime="{{ obra.date_published | date: '%Y-%m-%d' }}">{{ obra.date_published | date: '%d/%m/%Y' }}</time>{% endif %}</p></li>
 {% endfor %}
 </ul>
 {% endif %}

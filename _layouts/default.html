@@ -31,7 +31,7 @@
   </header>
   {% unless site.launch_ready %}<div class="edition-note">Primera edición en preparación</div>{% endunless %}
   <main id="contenido" tabindex="-1" class="{% if page.url == '/' %}home{% else %}reading{% endif %}">
-    {% unless page.url == '/' %}<nav class="crumb" aria-label="Ruta de navegación"><a href="{{ '/' | relative_url }}">Inicio</a>{% if page.layout == 'articulo' %} / <a href="{{ '/articulos/' | relative_url }}">Artículos</a>{% endif %} / <span aria-current="page">{{ page.title | escape }}</span></nav>{% endunless %}
+    {% unless page.url == '/' %}<nav class="crumb" aria-label="Ruta de navegación"><a href="{{ '/' | relative_url }}">Inicio</a>{% if page.layout == 'articulo' %} / <a href="{{ '/articulos/' | relative_url }}">Artículos</a>{% elsif page.layout == 'tema' %} / <a href="{{ '/temas/' | relative_url }}">Temas</a>{% elsif page.layout == 'serie' %} / <a href="{{ '/series/' | relative_url }}">Series</a>{% endif %} / <span aria-current="page">{{ page.title | escape }}</span></nav>{% endunless %}
     {{ content }}
   </main>
   <footer class="footer"><div class="footer-inner"><div><a class="footer-name" href="{{ '/' | relative_url }}">El Solano</a><p>Un lugar para contar. Un lugar para escuchar.</p></div><div class="footer-links"><a href="{{ '/sobre/' | relative_url }}">Identidad y criterios editoriales</a><a href="https://lasierradefrancia.es/">Atlas Sierra de Francia</a><a href="https://turismo.lasierradefrancia.es/">Turismo Sierra de Francia</a></div><p class="ownership">Camping Sierra de Francia SLU · Publicación editorial independiente.</p></div></footer>

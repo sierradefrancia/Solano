@@ -40,3 +40,6 @@ Las reediciones piloto conservan texto, fuentes y procedencia, con date_publishe
 
 ## Verificación
 `bundle install`; `bundle exec jekyll build`; comprobar sitemap y llms, estado de borradores y HTML de cada página. En fase de montaje: cinco páginas de presentación y primeras obras recuperadas en revisión, sin indexación; `robots.txt` permite rastreo del noindex. Identidad gráfica y primera selección de obras pendientes de revisión. No usar fechas de compilación como modificaciones sustanciales.
+
+## Descubrimiento transversal (SEO04)
+Los seis temas tienen índices estáticos con listados generados desde metadatos de obras publicadas. Gabi conserva su espacio propio; sus series se ordenan por series_order y sus historias independientes se separan. Las URLs de las obras no cambian. Las relaciones editoriales explícitas están en _data/relaciones.yml (slugs; enlazar solo obras publicadas). El buscador local /buscar/ carga un JSON generado por Jekyll con título, descripción, género, tema, entidades y texto de las obras publicadas; filtra sin distinguir tildes, sin servicios externos y con catálogo HTML alternativo. Excluir la pantalla de búsqueda de indexación y sitemap. Revisar tamaño y tiempos de carga del índice cuando el corpus crezca. No activar launch_ready hasta validación coordinada; ninguna fecha de obra se altera por estos cambios.

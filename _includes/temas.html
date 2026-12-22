@@ -1,0 +1,9 @@
+{% assign obras_tema = site.articulos | where: 'status','published' | where: 'published',true %}
+<div class="editorial-grid thematic-grid">
+{% assign paginas_tema = site.pages | where: 'layout','tema' %}
+{% for entrada in site.data.taxonomias.temas %}
+{% assign destino = paginas_tema | where: 'theme_id',entrada[0] | first %}
+{% assign cantidad = 0 %}{% for obra in obras_tema %}{% if obra.themes contains entrada[0] %}{% assign cantidad = cantidad | plus: 1 %}{% endif %}{% endfor %}
+{% if cantidad > 0 and destino %}<section>{% if include.heading == 'h2' %}<h2><a href="{{ destino.url | relative_url }}">{{ destino.title | escape }}</a></h2>{% else %}<h3><a href="{{ destino.url | relative_url }}">{{ destino.title | escape }}</a></h3>{% endif %}<p>{{ destino.description | escape }}</p><p class="work-meta">{{ cantidad }} {% if cantidad == 1 %}lectura{% else %}lecturas{% endif %}</p></section>{% endif %}
+{% endfor %}
+</div>

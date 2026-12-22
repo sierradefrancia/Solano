@@ -1,0 +1,8 @@
+---
+layout: null
+permalink: /buscar/indice.json
+sitemap: false
+---
+{% assign obras = site.articulos | where:'status','published' | where:'published',true %}[
+{% for obra in obras %}{"title":{{ obra.title | jsonify }},"description":{{ obra.description | jsonify }},"url":{{ obra.url | relative_url | jsonify }},"genre":{{ obra.genre | jsonify }},"genreLabel":{{ site.data.taxonomias.generos[obra.genre] | jsonify }},"themes":{{ obra.themes | jsonify }},"narrator":{{ obra.narrator | jsonify }},"place":{{ obra.primary_place | jsonify }},"entities":{{ obra.atlas_entities | jsonify }},"body":{{ obra.content | strip_html | normalize_whitespace | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% endfor %}]

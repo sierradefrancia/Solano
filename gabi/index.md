@@ -44,9 +44,17 @@ Déjalos que te lo cuenten ellos, que también tienen mucho que decir. [Por aqu�
 {% endif %}
 {% endfor %}
 
-{% if obras.size > 0 %}
+{% assign independientes = '' | split: ',' %}{% for obra in obras %}{% unless obra.series %}{% assign independientes = independientes | push: obra %}{% endunless %}{% endfor %}
+{% if independientes.size > 0 %}
 ## Historias de Gabi
-{% include listado.html obras=obras %}
+{% include listado.html obras=independientes %}
 {% endif %}
+{% for serie in series_gabi %}
+{% assign entregas = obras | where: 'series',serie.series_id | sort:'series_order' %}
+{% if entregas.size > 0 %}
+## En esta serie: {{ serie.title }}
+{% include listado.html obras=entregas %}
+{% endif %}
+{% endfor %}
 
 <p class="work-meta">Voz literaria de El Solano. <a href="/sobre/">Criterios editoriales</a>.</p>

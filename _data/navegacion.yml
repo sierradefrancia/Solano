@@ -2,9 +2,11 @@
   url: /
 - title: Artículos
   url: /articulos/
+- title: Temas
+  url: /temas/
 - title: Series
   url: /series/
 - title: Gabi
   url: /gabi/
-- title: Sobre El Solano
-  url: /sobre/
+- title: Buscar
+  url: /buscar/

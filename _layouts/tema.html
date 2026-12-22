@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1><p class="standfirst">{{ page.description | escape }}</p>
+{% assign obras = site.articulos | where: 'status','published' | where: 'published',true | sort: 'date_published' | reverse %}
+{% assign seleccion = '' | split: ',' %}
+{% for obra in obras %}{% if obra.themes contains page.theme_id %}{% assign seleccion = seleccion | push: obra %}{% endif %}{% endfor %}
+{% include listado.html obras=seleccion heading='h2' %}
+<p class="backlink"><a href="{{ '/temas/' | relative_url }}">Todos los temas</a></p>

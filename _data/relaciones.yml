@@ -1,0 +1,29 @@
+un-paseo-por-mogarraz:
+  - la-mujer-que-guardo-los-rostros
+  - el-marfil-que-cruzo-el-oceano
+la-mujer-que-guardo-los-rostros:
+  - un-paseo-por-mogarraz
+  - el-marfil-que-cruzo-el-oceano
+el-marfil-que-cruzo-el-oceano:
+  - un-paseo-por-mogarraz
+  - la-mujer-que-guardo-los-rostros
+un-paseo-por-las-batuecas:
+  - el-arte-de-perderse
+  - la-memoria-del-tiempo
+  - territorio-imaginado
+el-arte-de-perderse:
+  - un-paseo-por-las-batuecas
+  - la-memoria-del-tiempo
+  - territorio-imaginado
+la-memoria-del-tiempo:
+  - un-paseo-por-las-batuecas
+  - el-arte-de-perderse
+  - territorio-imaginado
+territorio-imaginado:
+  - un-paseo-por-las-batuecas
+  - el-arte-de-perderse
+  - la-memoria-del-tiempo
+un-paseo-por-la-pena-de-francia:
+  - la-montana-que-hablaba-en-morse
+la-montana-que-hablaba-en-morse:
+  - un-paseo-por-la-pena-de-francia
