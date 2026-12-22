@@ -17,6 +17,14 @@ series: paseos-con-gabi
 series_order: 5
 date_published: 2026-12-21
 last_modified_at: 2026-12-21
+illustration:
+  src: /assets/images/gabi/gabi-en-sequeros.webp
+  alt: "Gabi descansa bajo un árbol junto a una cruz de piedra, contemplando la Sierra desde Sequeros."
+  width: 1536
+  height: 1024
+  credit: "El Solano · fotografía de referencia de la dirección"
+  license: "Uso autorizado por dirección"
+  method: "Adaptación artística en acuarela generada con IA sobre fotografía documental; Gabi es una incorporación ficticia"
 atlas_sources:
   - url: https://lasierradefrancia.es/pueblos/conjuntos-historicos/sequeros/patrimonio/teatro/
     title: "Teatro del Liceo"
