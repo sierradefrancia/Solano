@@ -17,6 +17,14 @@ series: paseos-con-gabi
 series_order: 8
 date_published: 2026-12-21
 last_modified_at: 2026-12-21
+illustration:
+  src: /assets/images/gabi/gabi-en-las-batuecas.webp
+  alt: "Gabi sonríe con los brazos abiertos desde el alto de las Cabras Pintadas, ante los riscos y el bosque del valle de Las Batuecas."
+  width: 1536
+  height: 1024
+  credit: "El Solano · fotografía de referencia de la dirección"
+  license: "Uso autorizado por dirección"
+  method: "Adaptación artística en acuarela generada con IA sobre fotografía documental; Gabi es una incorporación ficticia"
 atlas_sources:
   - url: https://lasierradefrancia.es/lugares/las-batuecas/
     title: "Las Batuecas"
