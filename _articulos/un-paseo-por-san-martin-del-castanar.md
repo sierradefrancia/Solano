@@ -17,6 +17,14 @@ series: paseos-con-gabi
 series_order: 4
 date_published: 2026-12-21
 last_modified_at: 2026-12-21
+illustration:
+  src: /assets/images/gabi/gabi-en-san-martin.webp
+  alt: "Gabi curiosea junto a una carretilla y dos elementos de piedra, entre las casas serranas de San Martín del Castañar."
+  width: 1536
+  height: 1024
+  credit: "El Solano · fotografía de referencia de la dirección"
+  license: "Uso autorizado por dirección"
+  method: "Adaptación artística en acuarela generada con IA sobre fotografía documental; Gabi es una incorporación ficticia"
 atlas_sources:
   - url: https://lasierradefrancia.es/pueblos/conjuntos-historicos/san-martin-del-castanar/
     title: "San Martín del Castañar"
