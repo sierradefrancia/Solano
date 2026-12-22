@@ -17,6 +17,14 @@ series: paseos-con-gabi
 series_order: 7
 date_published: 2026-12-21
 last_modified_at: 2026-12-21
+illustration:
+  src: /assets/images/gabi/gabi-en-la-pena.webp
+  alt: "Gabi sonríe entre los robles de El Casarito con la silueta de la Peña de Francia al fondo."
+  width: 1536
+  height: 1024
+  credit: "El Solano · fotografía de referencia de la dirección"
+  license: "Uso autorizado por dirección"
+  method: "Adaptación artística en acuarela generada con IA sobre fotografía documental; Gabi es una incorporación ficticia"
 atlas_sources:
   - url: https://lasierradefrancia.es/pueblos/otros-pueblos/nava-de-francia/el-casarito/
     title: "El Casarito"
